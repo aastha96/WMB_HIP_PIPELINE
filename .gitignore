@@ -1,0 +1,11 @@
+.Rhistory
+.Rproj.user
+.RData
+.Ruserdata
+.renv/library/
+data/raw/
+data/processed/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
